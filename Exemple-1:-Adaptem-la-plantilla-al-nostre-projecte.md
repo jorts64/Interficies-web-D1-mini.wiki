@@ -1,6 +1,60 @@
 # Control WiFi d'un relé
 
+Anem a controlar un relé remotament amb una interfície web de 4 pàgines:
++ *index.html* amb la interfície de control
++ *maquinari.html* amb la descripció del maquinari
++ *connexio.html* amb instruccions de com connectar l'aparell al relé
++ *credits.html* amb informació de l'autor
+
+
 + Copiem la carpeta *plantilla* amb el nom *exemple1*, i canviem el nom del fitxer *plantilla.ino* per *exemple1.ino*. Recordeu que a l'entorn arduino la carpeta i el programa principal han de tenir el mateix nom, o tindrem problemes en carregar el fitxer *.ino*
-+ Carreguem el fitxer *exemple1.ino* a l'entorn arduino i fem les modificacions necessàries al programa
++ Carreguem el fitxer *exemple1.ino* a l'entorn arduino i fem les modificacions necessàries al programa:
+    + Entre les línies 10-12 hem d'afegir les definicions de les pàgines pròpies de la nostra interfície:
+~~~
+  initHelper(); //inclou connexió Wifi i server
+                // Aquí podem afegir altres funcions server.on()
+  server.begin();
+~~~
+
+Nosaltres definirem dues URL, per engegar i apagar el relé, i aquest bloc quedarà així:
+~~~
+  initHelper(); //inclou connexió Wifi i server
+                // Aquí podem afegir altres funcions server.on()
+  server.on("/on", engegar);
+  server.on("/off", apagar);
+  server.begin();
+~~~
+
+    + Caldrà definir les dues funcions abans del *setup()*:
+~~~
+void engegar() {
+  digitalWrite(D1, true);
+}
+
+void apagar() {
+  digitalWrite(D1, false);
+}
+~~~
+
+I al principi del *setup()* configurar aquest pin com a sortida:
+~~~
+  pinMode(D1, OUTPUT);..
+~~~
+
+Si feu servir el meu [kit D1 mini](https://github.com/jorts64/kit-D1-mini) haureu de canviar *D1* per *D7*, ja que vam modificar la connexió per no inutilitzar el bus I2C en altres projectes.
+
+Finalment a les línies 23-27 del fitxer [FSManager.cpp](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/plantilla/FSManager.cpp) caldrà modificar la configuració de la xarxa al vostre gust:
+
+~~~
+const char* ssid = "TAULA0";
+const char* password = "robotica";
+const char* host = "esp8266fs";
+// tria el tipus de connexió. Client WIFI_STA, Access Point WIFI_AP
+#define MODE_WIFI WIFI_AP
+~~~
+
+
+
+
  
 
