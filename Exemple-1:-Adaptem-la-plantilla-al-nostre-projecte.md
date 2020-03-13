@@ -145,8 +145,15 @@ function engega() {
   xhttp.send();
 }
 ~~~
-que crida a la URL que vam definir al codi arduino corresponent
- 
+que crida a la URL (_/on_) que vam definir al codi arduino corresponent
+![index](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-171135_Samsung%20Internet.jpg)
+
+### Resta de fitxers html
+Igualment fem els canvis corresponents a cadascuna de les pàgines:
++ [maquinari.html](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/exemple1/data/maquinari.html)
+![maquinari](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-171224_Samsung%20Internet.jpg) 
++ [connexio.html](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/exemple1/data/connexio.html)
+![connexio](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-171307_Samsung%20Internet.jpg)
 
 
 
