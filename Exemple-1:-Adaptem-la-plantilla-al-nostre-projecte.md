@@ -1,7 +1,7 @@
 # Control WiFi d'un relé
 
 Anem a controlar un relé remotament amb una interfície web de 4 pàgines:
-+ *index.html* amb la interfície de control
++ *index.htm* amb la interfície de control
 + *maquinari.html* amb la descripció del maquinari
 + *connexio.html* amb instruccions de com connectar l'aparell al relé
 + *credits.html* amb informació de l'autor
@@ -70,12 +70,14 @@ A la carpeta *data* ens quedem amb els fitxers:
 i esborrem la resta de fitxers.
 
 Fem 4 còpies de test.html amb els noms
-+ *index.html*
++ *index.htm*
 + *maquinari.html*
 + *connexio.html*
 + *credits.html* 
 
 i esborrem el fitxer original *test.html*
+
+Fixeu-vos que el fitxer no es diu *index.html*, sino *index.htm*, ja que és el nom pde l'arxiu per defecte a la carpeta per *FSManager.cpp*.
 
 Afegim a aquesta carpeta data els fitxers:
 + [maqbloc.jpg](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/exemple1/data/maqbloc.jpg)
@@ -93,13 +95,13 @@ Canviem les línies
 
 per
 ~~~
-    <a href="index.html" class="w3-bar-item w3-button">Control</a>
+    <a href="index.htm" class="w3-bar-item w3-button">Control</a>
     <a href="maquinari.html" class="w3-bar-item w3-button">Maquinari</a>
     <a href="connexio.html" class="w3-bar-item w3-button">Connexió</a>
     <a href="credits.html" class="w3-bar-item w3-button">Crèdits</a>
 ~~~
 
-### index.html
+### index.htm
 
 
 
