@@ -77,6 +77,30 @@ Fem 4 còpies de test.html amb els noms
 
 i esborrem el fitxer original *test.html*
 
+Afegim a aquesta carpeta data els fitxers:
++ [maqbloc.jpg](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/exemple1/data/maqbloc.jpg)
++ [maqsep.jpg](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/exemple1/data/maqsep.jpg)
+
+### sidebar.html
+
+Canviem les línies 
+
+~~~
+    <a href="#" class="w3-bar-item w3-button">Link 1</a>
+    <a href="#" class="w3-bar-item w3-button">Link 2</a>
+    <a href="#" class="w3-bar-item w3-button">Link 3</a>
+~~~
+
+per
+~~~
+    <a href="index.html" class="w3-bar-item w3-button">Control</a>
+    <a href="maquinari.html" class="w3-bar-item w3-button">Maquinari</a>
+    <a href="connexio.html" class="w3-bar-item w3-button">Connexió</a>
+    <a href="credits.html" class="w3-bar-item w3-button">Crèdits</a>
+~~~
+
+### index.html
+
 
 
 
