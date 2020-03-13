@@ -102,7 +102,51 @@ per
 ~~~
 
 ### index.htm
+ Canviem el títol de la pàgina a la línia 23:
+~~~
+  <span class="w3-center w3-padding-16">Control rel&eacute;</span>
+~~~
+I la barra de menú inferior a les línes 14-16 per:
+~~~
+    <a href="maquinari.html" class="w3-bar-item w3-button w3-right">Maquinari &#9654; </a>
+~~~
+I el contingut propi de la pàgina web per:
+~~~
+<!--  ************* INICI CONTINGUT PROPI DE LA PÀGINA ****************   -->
+<p></br></br></br></p>
+<p>
+<button class="w3-button w3-block w3-jumbo w3-green" onclick="engega()">Engega</button>
+</p>
+<p></p>
+<button class="w3-button w3-block w3-jumbo w3-red" onclick="apaga()">Apaga</button>
+</p>
 
+
+<script>
+function engega() {
+  var xhttp = new XMLHttpRequest();
+  xhttp.open("GET", "on", false);
+  xhttp.send();
+}
+function apaga() {
+  var xhttp = new XMLHttpRequest();
+  xhttp.open("GET", "off", false);
+  xhttp.send();
+}
+</script>
+
+<!--  *************** FI CONTINGUT PROPI DE LA PÀGINA *****************   -->
+~~~
+Fixeu-vos que definim dos botons, amb la funció a executar quan cliquem amb ells, del tipus:
+~~~
+function engega() {
+  var xhttp = new XMLHttpRequest();
+  xhttp.open("GET", "on", false);
+  xhttp.send();
+}
+~~~
+que crida a la URL que vam definir al codi arduino corresponent
+ 
 
 
 
