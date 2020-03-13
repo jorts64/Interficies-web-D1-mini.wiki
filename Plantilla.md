@@ -42,7 +42,7 @@ Amb el fitxer [sidebar.html](https://github.com/jorts64/Interficies-web-D1-mini/
 
 ![pàgina model](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-100303_Samsung%20Internet.jpg)
 
-Només hem de modificar, afegir o eliminar les línies del tipus
+Només hem de modificar, afegir o eliminar del fitxer [sidebar.html](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/plantilla/data/sidebar.html) les línies del tipus
 ~~~
  <a href="#" class="w3-bar-item w3-button">Link 1</a>
 ~~~
