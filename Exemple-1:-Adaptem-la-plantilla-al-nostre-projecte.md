@@ -10,7 +10,7 @@ Anem a controlar un relé remotament amb una interfície web de 4 pàgines:
 
 Copiem la carpeta *plantilla* amb el nom *exemple1*, i canviem el nom del fitxer *plantilla.ino* per *exemple1.ino*. Recordeu que a l'entorn arduino la carpeta i el programa principal han de tenir el mateix nom, o tindrem problemes en carregar el fitxer *.ino*
 
-### Canvis al codi arduino
+## Canvis al codi arduino
 
 Carreguem el fitxer *exemple1.ino* a l'entorn arduino i fem les modificacions necessàries al programa:
 
@@ -57,6 +57,26 @@ const char* host = "esp8266fs";
 // tria el tipus de connexió. Client WIFI_STA, Access Point WIFI_AP
 #define MODE_WIFI WIFI_AP
 ~~~
+
+## Interfície web
+
+A la carpeta *data* ens quedem amb els fitxers:
++ *favicon.ico*
++ *sidebar.html*
++ *test.html*
++ *w3.css*
++ *w3.js*
+
+i esborrem la resta de fitxers.
+
+Fem 4 còpies de test.html amb els noms
++ *index.html*
++ *maquinari.html*
++ *connexio.html*
++ *credits.html* 
+
+i esborrem el fitxer original *test.html*
+
 
 
 
