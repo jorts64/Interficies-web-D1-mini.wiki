@@ -154,8 +154,11 @@ Igualment fem els canvis corresponents a cadascuna de les pàgines:
 ![maquinari](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-171224_Samsung%20Internet.jpg) 
 + [connexio.html](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/exemple1/data/connexio.html)
 ![connexio](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-171307_Samsung%20Internet.jpg)
++ [credits.html](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/exemple1/data/credits.html)
+![credits](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-171336_Samsung%20Internet.jpg)
 
-
+enviem el codi arduino i la imatge de la carpeta *data* al nostre D1 mini, i ja tindrem funcionant el nostre control remot
+![sidebar](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-171416_Samsung%20Internet.jpg)
 
 
  
