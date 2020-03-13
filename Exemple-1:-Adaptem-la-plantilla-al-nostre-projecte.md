@@ -6,14 +6,15 @@ Anem a controlar un relé remotament amb una interfície web de 4 pàgines:
 + *connexio.html* amb instruccions de com connectar l'aparell al relé
 + *credits.html* amb informació de l'autor
 
-## Canvis necessaris
+## Utilitzant la plantilla
 
-+ Copiem la carpeta *plantilla* amb el nom *exemple1*, i canviem el nom del fitxer *plantilla.ino* per *exemple1.ino*. Recordeu que a l'entorn arduino la carpeta i el programa principal han de tenir el mateix nom, o tindrem problemes en carregar el fitxer *.ino*
+Copiem la carpeta *plantilla* amb el nom *exemple1*, i canviem el nom del fitxer *plantilla.ino* per *exemple1.ino*. Recordeu que a l'entorn arduino la carpeta i el programa principal han de tenir el mateix nom, o tindrem problemes en carregar el fitxer *.ino*
 
 ### Canvis al codi arduino
 
-+ Carreguem el fitxer *exemple1.ino* a l'entorn arduino i fem les modificacions necessàries al programa:
-    + Entre les línies 10-12 hem d'afegir les definicions de les pàgines pròpies de la nostra interfície:
+Carreguem el fitxer *exemple1.ino* a l'entorn arduino i fem les modificacions necessàries al programa:
+
+Entre les línies 10-12 hem d'afegir les definicions de les pàgines pròpies de la nostra interfície:
 ~~~
   initHelper(); //inclou connexió Wifi i server
                 // Aquí podem afegir altres funcions server.on()
@@ -29,7 +30,7 @@ Nosaltres definirem dues URL, per engegar i apagar el relé, i aquest bloc queda
   server.begin();
 ~~~
 
-    + Caldrà definir les dues funcions abans del *setup()*:
+Caldrà definir les dues funcions abans del *setup()*:
 ~~~
 void engegar() {
   digitalWrite(D1, true);
