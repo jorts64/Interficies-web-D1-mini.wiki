@@ -6,8 +6,12 @@ Anem a controlar un relé remotament amb una interfície web de 4 pàgines:
 + *connexio.html* amb instruccions de com connectar l'aparell al relé
 + *credits.html* amb informació de l'autor
 
+## Canvis necessaris
 
 + Copiem la carpeta *plantilla* amb el nom *exemple1*, i canviem el nom del fitxer *plantilla.ino* per *exemple1.ino*. Recordeu que a l'entorn arduino la carpeta i el programa principal han de tenir el mateix nom, o tindrem problemes en carregar el fitxer *.ino*
+
+### Canvis al codi arduino
+
 + Carreguem el fitxer *exemple1.ino* a l'entorn arduino i fem les modificacions necessàries al programa:
     + Entre les línies 10-12 hem d'afegir les definicions de les pàgines pròpies de la nostra interfície:
 ~~~
