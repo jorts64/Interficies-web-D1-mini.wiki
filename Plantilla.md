@@ -36,7 +36,7 @@ El fitxer [test.html](https://github.com/jorts64/Interficies-web-D1-mini/blob/ma
     <a href="#" class="w3-bar-item w3-button w3-middle"> &#128316; Link 2</a>
     <a href="#" class="w3-bar-item w3-button w3-right">Link 3 &#9654; </a>
 ~~~
-Podeu utilitzar altres símbols, com ara &#9198; &#9197; &#9995; &#127777;. Les codificacions HTML les trobareu a [w3schools Emoji Unicode Reference](https://www.w3schools.com/charsets/ref_emoji.asp)
+Podeu utilitzar altres símbols per les icones, com ara &#9198; &#9197; &#9995; &#127777;. Les codificacions HTML les trobareu a [w3schools Emoji Unicode Reference](https://www.w3schools.com/charsets/ref_emoji.asp)
 
 
 Amb el fitxer [sidebar.html](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/plantilla/data/sidebar.html) configurarem la barra de menú lateral, que s'activa en clicar a la icona &#9776;
