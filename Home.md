@@ -5,7 +5,11 @@ Un dels problemes que he trobat treballant amb els meus alumnes projectes IoT am
 Amb les llibreries [w3.css](https://www.w3schools.com/w3css/default.asp) i [w3.js]
 (https://www.w3schools.com/w3js/default.asp) de [w3schools](https://www.w3schools.com/) he pogut preparar una [plantilla](https://github.com/jorts64/Interficies-web-D1-mini/wiki/Plantilla) que no necessita elements exteriors (es pot fer servir amb el D1 mini en mode AP)
 
-| 1 | 2 | 3 |
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
 | ![pàgina model](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-100303_Samsung%20Internet.jpg) | ![menu lateral](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-100252_Samsung%20Internet.jpg) |
 
