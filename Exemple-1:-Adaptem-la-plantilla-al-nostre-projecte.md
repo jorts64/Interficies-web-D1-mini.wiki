@@ -48,7 +48,7 @@ I al principi del *setup()* configurar aquest pin com a sortida:
 
 Si feu servir el meu [kit D1 mini](https://github.com/jorts64/kit-D1-mini) haureu de canviar *D1* per *D7*, ja que vam modificar la connexió per no inutilitzar el bus I2C en altres projectes.
 
-Finalment a les línies 23-27 del fitxer [FSManager.cpp](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/plantilla/FSManager.cpp) caldrà modificar la configuració de la xarxa al vostre gust:
+Finalment a les línies 23-27 del fitxer *FSManager.cpp* caldrà modificar la configuració de la xarxa al vostre gust:
 
 ~~~
 const char* ssid = "TAULA0";
