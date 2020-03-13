@@ -8,7 +8,7 @@ Amb les llibreries [w3.css](https://www.w3schools.com/w3css/default.asp) i [w3.j
 
 | Exemple pàgina | Barra lateral |
 |----------------|---------------|
-| ![pàgina model](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-100303_Samsung%20Internet.jpg) | ![menu lateral](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-100252_Samsung%20Internet.jpg) |
+| ![menu lateral](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-100252_Samsung%20Internet.jpg) | ![pàgina model](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200313-100303_Samsung%20Internet.jpg) |  
 
 Veiem alguns exemples:
 + [Exemple 1: Adaptem la plantilla al nostre projecte](https://github.com/jorts64/Interficies-web-D1-mini/wiki/Exemple-1:-Adaptem-la-plantilla-al-nostre-projecte)
