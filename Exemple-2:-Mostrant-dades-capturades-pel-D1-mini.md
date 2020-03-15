@@ -149,3 +149,5 @@ Molt semblant a *hr.html*, fixeu-vos com a la funció *myTimer()* canviem la ima
 ~~~
 	   document.getElementById('icona').src = 'hot.svg';
 ~~~
+![humitat relativa](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200315-112055_Samsung%20Internet.jpg)
+![temperatura](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/images/Screenshot_20200315-112025_Samsung%20Internet.jpg)
