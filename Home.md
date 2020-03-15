@@ -11,4 +11,5 @@ Utilitzant les llibreries [w3.css](https://www.w3schools.com/w3css/default.asp) 
 
 Us deixo alguns alguns exemples:
 + [Exemple 1: Adaptem la plantilla al nostre projecte](https://github.com/jorts64/Interficies-web-D1-mini/wiki/Exemple-1:-Adaptem-la-plantilla-al-nostre-projecte)
++ [Exemple-2:-Mostrant-dades-capturades-pel-D1-mini](https://github.com/jorts64/Interficies-web-D1-mini/wiki/Exemple-2:-Mostrant-dades-capturades-pel-D1-mini)
  
