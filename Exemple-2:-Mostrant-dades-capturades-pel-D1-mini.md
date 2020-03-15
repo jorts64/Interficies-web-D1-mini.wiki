@@ -51,7 +51,7 @@ void loop() {
 ~~~
 ## Interfície web
 A la carpeta *data* farem una còpia de *index.htm* amb el nom *hr.html*
-### rh.html
+### hr.html
 Canviarem el contingut propi de la pàgina por:
 ~~~
 <!--  ************* INICI CONTINGUT PROPI DE LA PÀGINA ****************   -->
@@ -92,7 +92,10 @@ Canviarem el contingut propi de la pàgina por:
 
 <!--  *************** FI CONTINGUT PROPI DE LA PÀGINA *****************   -->
 ~~~
-Fixeu-vos com he declarat un *button* amb l'identificador *valor* 
+Fixeu-vos com he declarat un *button* amb l'identificador *valor*.
+ 
 La funció *myTimer()* recupera la dada de la humitat relativa cridant a la funció *loadHR* que utilitza la comunicació AJAX. Activem un temporitzador de 3 segons per a aquesta funció amb *setInterval* i la cridem una primera vegada per mostrar el valor inicial.
 
 També he posat una sèrie d'imatges amb *class="nuvols"* que es veuran en forma de carrusel gràcies a la funció [w3.slideshow](https://www.w3schools.com/w3js/w3js_slideshow.asp) de la llibreria [w3.js](https://www.w3schools.com/w3js/default.asp). Realment us suggereixo fer una ullada a aquesta llibreria i també a [w3.css](https://www.w3schools.com/w3css/default.asp) ja que trobareu eines molt útils per millorar l'aspecte de les vostres pàgines web.
+
+### index.htm
