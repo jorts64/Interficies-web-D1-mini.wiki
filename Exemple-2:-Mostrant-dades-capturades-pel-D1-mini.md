@@ -50,7 +50,7 @@ void loop() {
 }
 ~~~
 ## Interfície web
-A la carpeta *data* farem una còpia de *index.htm* amb el nom *hr.html*
+A la carpeta *data* farem una còpia de *index.htm* amb el nom *hr.html*, esborrarem les imatges pròpies de *exemple1* i posarem les imatges de *exemple2*.
 ### hr.html
 Canviarem el contingut propi de la pàgina por:
 ~~~
