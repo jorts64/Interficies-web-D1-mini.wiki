@@ -49,8 +49,15 @@ void loop() {
   
 }
 ~~~
+
+Com farem servir imatges *SVG* haurem de modificar el codi de [FSManager.cpp](https://github.com/jorts64/Interficies-web-D1-mini/blob/master/exemple2/FSManager.cpp) afegint a la funció *getContentType()* les línies
+~~~
+  } else if (filename.endsWith(".svg")) {
+    return "image/svg+xml";
+~~~
+
 ## Interfície web
-A la carpeta *data* farem una còpia de *index.htm* amb el nom *hr.html*, esborrarem les imatges pròpies de *exemple1* i posarem les imatges de *exemple2*.
+A la carpeta *data* farem una còpia de *index.htm* amb el nom *hr.html*, esborrarem les imatges pròpies de *exemple1* i posarem les imatges de *exemple2*. En aquest cas hem fet servir fitxers vectorials *SVG* lliures de [freesvg.org](https://freesvg.org/).
 ### hr.html
 Canviarem el contingut propi de la pàgina por:
 ~~~
