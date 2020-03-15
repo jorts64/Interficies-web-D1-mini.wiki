@@ -99,3 +99,53 @@ La funció *myTimer()* recupera la dada de la humitat relativa cridant a la func
 També he posat una sèrie d'imatges amb *class="nuvols"* que es veuran en forma de carrusel gràcies a la funció [w3.slideshow](https://www.w3schools.com/w3js/w3js_slideshow.asp) de la llibreria [w3.js](https://www.w3schools.com/w3js/default.asp). Realment us suggereixo fer una ullada a aquesta llibreria i també a [w3.css](https://www.w3schools.com/w3css/default.asp) ja que trobareu eines molt útils per millorar l'aspecte de les vostres pàgines web.
 
 ### index.htm
+Canviarem el contingut propi de la pàgina por:
+~~~
+<!--  ************* INICI CONTINGUT PROPI DE LA PÀGINA ****************   -->
+<br/>
+<table class="w3-table w3-centered ">
+	<tr>
+		<td>
+		</td>
+		<td>
+			<button class="w3-button w3-round-xxlarge w3-green" id="valor">N/A</button>
+		</td>
+		<td style="width:50%">
+			<img id='icona' src='cold.svg'>			
+		</td>
+	</tr>
+	</table>
+
+<script>
+  function loadT() {
+    var xhttp = new XMLHttpRequest();
+	var temp = 0;
+	xhttp.open('GET', 'ajax_t.txt', false);
+	xhttp.send();
+	temp = parseFloat(xhttp.responseText);
+	return (temp);
+	}
+	
+  var myVar = setInterval(myTimer, 3000);
+  function myTimer() {
+	var t= loadT();
+	document.getElementById('valor').innerHTML = t+" &deg;C";
+	if (t>27) {
+	   document.getElementById('icona').src = 'hot.svg';
+       }
+    else {
+       document.getElementById('icona').src = 'warm.svg';
+       }
+	}
+
+  myTimer();
+	
+</script>
+
+
+<!--  *************** FI CONTINGUT PROPI DE LA PÀGINA *****************   -->
+~~~
+Molt semblant a *hr.html*, fixeu-vos com a la funció *myTimer()* canviem la imatge amb *id='icona'* en funció de la temperatura amb codi del tipus
+~~~
+	   document.getElementById('icona').src = 'hot.svg';
+~~~
