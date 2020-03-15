@@ -9,7 +9,7 @@ Anem a visualitzar dades de temperatura i humitat relativa remotament amb una in
 
 Com veieu l'estructura és molt semblant a la de l'[exemple1](https://github.com/jorts64/Interficies-web-D1-mini/wiki/Exemple-1:-Adaptem-la-plantilla-al-nostre-projecte). Per tant farem una còpia de la carpeta *exemple1* amb el nom *exemple2* i canviarem el nom del fitxer *exemple1.ino* per *exemple2.ino*.
 
-La barra lateral de menú i els darrers tres fitxers són lleugeres modificacions dels utilitzats a l'*exemple1*. Ens centrarem en els canvis al codi arduino i les dos primeres pàgines HTML
+La barra lateral de menú i els darrers tres fitxers són lleugeres modificacions dels utilitzats a l'*exemple1*. Ens centrarem en els canvis al codi arduino i els canvis més importants de les dos primeres pàgines HTML
 
 ## Canvis al codi arduino
 Ara tindrem dues URL per llegir les dades, que utilitzarem per recollir les dades amb [AJAX](https://www.w3schools.com/js/js_ajax_intro.asp). D'aquesta manera actualitzarem les dades a les pàgines web sense recarregar tota la pàgina:
@@ -49,8 +49,50 @@ void loop() {
   
 }
 ~~~
-## rh.html
-
+## Interfície web
+A la carpeta *data* farem una còpia de *index.htm* amb el nom *hr.html*
+### rh.html
+Canviarem el contingut propi de la pàgina por:
 ~~~
+<!--  ************* INICI CONTINGUT PROPI DE LA PÀGINA ****************   -->
+<div class="w3-container w3-center">
+	<br/>
+	<button class="w3-button w3-round-xxlarge w3-blue" id="valor">N/A</button>
+	<br/><br/>
+</div>
+
+<img class="nuvols" src='sivvus_weather_symbols_1.svg'>
+<img class="nuvols" src='sivvus_weather_symbols_2.svg'>
+<img class="nuvols" src='sivvus_weather_symbols_3.svg'>
+<img class="nuvols" src='sivvus_weather_symbols_4.svg'>
+<img class="nuvols" src='sivvus_weather_symbols_5.svg'>
+<img class="nuvols" src='sivvus_weather_symbols_6.svg'>
 
 
+<script>
+  function loadHR() {
+    var xhttp = new XMLHttpRequest();
+	var temp = 0;
+	xhttp.open('GET', 'ajax_hr.txt', false);
+	xhttp.send();
+	temp = parseFloat(xhttp.responseText);
+	return (temp);
+	}
+	
+  var myVar = setInterval(myTimer, 3000);
+  function myTimer() {
+	var t= loadHR();
+	document.getElementById('valor').innerHTML = t+" % HR";
+	}
+
+  myTimer();
+  w3.slideshow(".nuvols");  
+</script>
+
+
+<!--  *************** FI CONTINGUT PROPI DE LA PÀGINA *****************   -->
+~~~
+Fixeu-vos com he declarat un *button* amb l'identificador *valor* 
+La funció *myTimer()* recupera la dada de la humitat relativa cridant a la funció *loadHR* que utilitza la comunicació AJAX. Activem un temporitzador de 3 segons per a aquesta funció amb *setInterval* i la cridem una primera vegada per mostrar el valor inicial.
+
+També he posat una sèrie d'imatges amb *class="nuvols"* que es veuran en forma de carrusel gràcies a la funció [w3.slideshow](https://www.w3schools.com/w3js/w3js_slideshow.asp) de la llibreria [w3.js](https://www.w3schools.com/w3js/default.asp). Realment us suggereixo fer una ullada a aquesta llibreria i també a [w3.css](https://www.w3schools.com/w3css/default.asp) ja que trobareu eines molt útils per millorar l'aspecte de les vostres pàgines web.
