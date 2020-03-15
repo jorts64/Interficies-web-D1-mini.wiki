@@ -132,10 +132,10 @@ Canviarem el contingut propi de la pàgina por:
 	document.getElementById('valor').innerHTML = t+" &deg;C";
 	if (t>27) {
 	   document.getElementById('icona').src = 'hot.svg';
-       }
-    else {
-       document.getElementById('icona').src = 'warm.svg';
-       }
+           }
+        else {
+           document.getElementById('icona').src = 'warm.svg';
+           }
 	}
 
   myTimer();
